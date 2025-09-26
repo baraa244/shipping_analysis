@@ -26,5 +26,5 @@ df['DeliveryDays'] = (df['ShippedDate'] - df['OrderDate']).dt.days
 avg_shipping_by_company = df.groupby("ShippingCompany")['ShippingCost'].mean()
 print("📊 Avg Shipping Cost by Company:")
 print(avg_shipping_by_company)
-df.to_csv("cleaned_orders_final.csv)",index=False)
+df.to_csv("cleaned_orders_final.csv")
 print(df.isna().sum())
